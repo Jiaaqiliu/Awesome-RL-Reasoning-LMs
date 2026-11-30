@@ -106,6 +106,9 @@ Core papers that established the field of reinforcement learning for language mo
 - **Parallel-R1: Towards Parallel Thinking via Reinforcement Learning** - [arXiv:2509.07980](https://arxiv.org/abs/2509.07980) *(arXiv 2025)*  
   *First RL framework enabling parallel thinking behaviors, 8.4% accuracy improvement over sequential models*
 
+- **Interleaved Reasoning for Large Language Models via Reinforcement Learning** - [arXiv:2505.19640](https://arxiv.org/abs/2505.19640) *(NeurIPS 2025 MTI-LLM)*  
+  *Pure-RL training (PPO, GRPO, REINFORCE++) with intermediate-answer rewards to interleave thinking and answering without external tools or length penalties, improving Pass@1 by 12.5% while reducing reasoning length by 37% and TTFT by over 80%*
+
 - **Logic-RL: Unleashing LLM Reasoning with Rule-Based Reinforcement Learning** - [arXiv:2502.14768](https://arxiv.org/abs/2502.14768) *(arXiv 2025)*  
   *Uses synthetic logic puzzles for training, 125% improvement on AIME with only 5K training examples*
 
